@@ -1,13 +1,7 @@
-`verbosesubtitles`
+`verbosesubtitles blacklistedsounds add autocomplete` - utilize autocomplete to add the string of an existing sound to the blacklist
 
----+`blacklistedsounds`
+`verbosesubtitles blacklistedsounds add custom` - add any arbitrary string to the blacklist
 
----+---+`add`
+`verbosesubtitles blacklistedsounds remove` - utilize autocomplete to remove a sound from the blacklist
 
----+---+---+`autocomplete`: utilize autocomplete to add the string of an existing sound to the blacklist
-
----+---+---+`custom`: add any arbitrary string to the blacklist
-
----+---+`remove`: remove a sound from the blacklist
-
----+---+`list`: list sounds from the blacklist
+`verbosesubtitles blacklistedsounds list` - list sounds from the blacklist
