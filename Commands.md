@@ -1,3 +1,4 @@
+# Available Commands
 `verbosesubtitles blacklistedsounds add autocomplete` - utilize autocomplete to add the string of an existing sound to the blacklist
 
 `verbosesubtitles blacklistedsounds add custom` - add any arbitrary string to the blacklist
