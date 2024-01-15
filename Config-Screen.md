@@ -21,3 +21,14 @@ Each subtitle property can have its own label, and each label can have its own s
 
 # Log Subtitles To File
 All subtitles handled by Verbose Subtitles can be logged to a file named "verbose-subtitles-log.txt" at the root of your .minecraft folder (this may change to a new location in the future). The file will appear once at least one subtitle has been handled by Verbose Subtitles.
+
+# Sound Blacklist
+The sound blacklist simply checks if the ID of the sound being played contains any string in the blacklist. If a sub-string of the ID has been matched to a string in the blacklist, the subtitle is not displayed. Therefore, it is trivial to blacklist both specific sounds or large groups of sounds.
+
+## Examples
+
+`minecraft:block.sand.step` - will block the single set of sound variations that play when you walk on sand.
+
+`minecraft:block` - will block all block related sounds.
+
+`minecraft` - will block all sounds under the minecraft namespace.
