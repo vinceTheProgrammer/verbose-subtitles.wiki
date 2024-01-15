@@ -11,7 +11,7 @@
 | Label | Each subtitle property (id, volume, pitch, etc) has this setting. See below for more information. |
 | Label Style | Each subtitle property (id, volume, pitch, etc) has this setting. See below for more information. |
 | Log Subtitles To File   | Sets whether all subtitles handled by Verbose Subtitles will be logged to a file. See below for more information.      |
-| Sound Blacklist   | Sets which sounds will not be displayed in subtitles.       |
+| Sound Blacklist   | Sets which sounds will not be displayed in subtitles. See below for more information.       |
 
 # Label
 Each subtitle property can have its own label, which is the text that prefixes that corresponding subtitle property. For example, if you set the label for Sound ID to "wow", the sound ID "minecraft:block.sand.step" would be prefixed as "wowminecraft:block.sand.step" when displayed.
