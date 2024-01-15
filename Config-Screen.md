@@ -25,6 +25,8 @@ All subtitles handled by Verbose Subtitles can be logged to a file named "verbos
 # Sound Blacklist
 The sound blacklist simply checks if the ID of the sound being played contains any string in the blacklist. If a sub-string of the ID has been matched to a string in the blacklist, the subtitle is not displayed. Therefore, it is trivial to blacklist both specific sounds or large groups of sounds.
 
+Regex support coming soon.
+
 ## Examples
 
 `minecraft:block.sand.step` - will block the single set of sound variations that play when you walk on sand.
