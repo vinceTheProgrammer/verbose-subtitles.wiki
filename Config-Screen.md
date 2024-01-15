@@ -32,3 +32,7 @@ The sound blacklist simply checks if the ID of the sound being played contains a
 `minecraft:block` - will block all block related sounds.
 
 `minecraft` - will block all sounds under the minecraft namespace.
+
+## Note
+- If certain subtitles are not displaying or no subtitles are displaying with Verbose Subtitles enabled, **check your sound blacklist!!** This had confused me a few times already lol.
+- The sound blacklist can also be managed via commands. See [Available Commands](https://github.com/vinceTheProgrammer/verbose-subtitles/wiki/Commands#available-commands)
